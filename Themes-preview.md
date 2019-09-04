@@ -1,5 +1,9 @@
 Here you can find a preview of all the themes
 
+## Arc-Dark
+
+![Arc-Dark](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Dark/screenshot.png)
+
 ## DanDrumStone
 
 ![DanDrumStone](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyDanDrumStone.png)
