@@ -40,6 +40,10 @@ Here you can find a preview of all the themes
 
 ![Nord](https://i.imgur.com/weR89yy.jpg)
 
+## Twasi
+
+![Twasi](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Twasi/screenshot.png?raw=true)
+
 ## Spicy
 
 ![Spicy](https://github.com/morpheusthewhite/spicetify-themes/raw/master/NightMoon/screenshot.png)
