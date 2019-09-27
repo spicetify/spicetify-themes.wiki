@@ -46,7 +46,7 @@ Here you can find a preview of all the themes
 
 ## Spicy
 
-![Spicy](https://github.com/morpheusthewhite/spicetify-themes/raw/master/NightMoon/screenshot.png)
+![Spicy](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Spicy/screenshot.png?raw=true)
 
 ## TychoAwake
 
