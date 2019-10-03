@@ -40,6 +40,10 @@ Here you can find a preview of all the themes
 
 ![Nord](https://i.imgur.com/weR89yy.jpg)
 
+## ShadowCustom
+
+![ShadowCustom](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/ShadowCustom/7JL4785.png)
+
 ## Twasi
 
 ![Twasi](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Twasi/screenshot.png?raw=true)
