@@ -48,6 +48,10 @@ Here you can find a preview of all the themes
 
 ![Twasi](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Twasi/screenshot.png?raw=true)
 
+## SolarizedDark
+
+![SolarizedDark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/SolarizedDark/screenshot.png?raw=true)
+
 ## Spicy
 
 ![Spicy](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Spicy/screenshot.png?raw=true)
