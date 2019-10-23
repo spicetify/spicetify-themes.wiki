@@ -40,6 +40,10 @@ Here you can find a preview of all the themes
 
 ![Nord](https://i.imgur.com/weR89yy.jpg)
 
+## Pop-Dark
+
+![Pop-Dark](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Pop-Dark/screenshot1.jpg)
+
 ## ShadowCustom
 
 ![ShadowCustom](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/ShadowCustom/7JL4785.png)
