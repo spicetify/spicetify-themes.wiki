@@ -30,7 +30,7 @@ Here you can find a preview of all the themes
 
 ## Midnight-Light
 
-![Midnight-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Midnight-Light/screenshot1.pngA)
+![Midnight-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Midnight-Light/screenshot1.png)
 
 ## Night
 
