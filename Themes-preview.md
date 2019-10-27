@@ -28,6 +28,10 @@ Here you can find a preview of all the themes
 
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
 
+## Midnight-Light
+
+![Midnight-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Midnight-Light/screenshot1.pngA)
+
 ## Night
 
 ![Night](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Night/screenshot.png)
