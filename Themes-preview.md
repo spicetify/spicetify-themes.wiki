@@ -1,4 +1,4 @@
-Here you can find a preview of all the themes
+Here you can find a preview of all the themes. Some of them may have different color scheme (in that case you'll find different entries in the same theme, each one named after the color theme).
 
 ## Arc-Dark
 
@@ -67,6 +67,16 @@ Here you can find a preview of all the themes
 ## TychoAwake
 
 ![TychoAwake](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyTychoAwake.png)
+
+## Vaporwave
+
+### NewRetro
+
+![NewRetro](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/NewRetro.PNG)
+
+### SeaPunk
+
+![SeaPunk](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/SeaPunk.PNG)
 
 ## WintergatanBlueprint
 
