@@ -32,6 +32,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Midnight-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Midnight-Light/screenshot1.png)
 
+## Night-Owl
+
+![Night-Owl](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Night-Owl/screenshot.png)
+
 ## Night
 
 ![Night](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Night/screenshot.png)
