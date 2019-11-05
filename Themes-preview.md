@@ -24,6 +24,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Elementary](https://i.imgur.com/w8A5q9U.png)
 
+## Gradianto
+
+![Gradianto](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Gradianto/Screenshots/Screenshot_1.png)
+
 ## JarvisBot
 
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
