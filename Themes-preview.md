@@ -32,6 +32,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
 
+## Lovelace
+
+![Lovelace](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Lovelace/artist-screenshot.png)
+
 ## Midnight-Light
 
 ![Midnight-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Midnight-Light/screenshot1.png)
@@ -71,6 +75,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 ## Spicy
 
 ![Spicy](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Spicy/screenshot.png?raw=true)
+
+## Sweet
+
+![Sweet](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Sweet/screenshot.png)
 
 ## TychoAwake
 
