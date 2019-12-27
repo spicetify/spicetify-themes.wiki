@@ -4,6 +4,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Arc-Dark](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Dark/screenshot.png)
 
+## Black
+
+![Black](https://i.imgur.com/HjK3Gab.png)
+
 ## Challenger-Deep
 
 ![Challenger-Deep](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Challenger-Deep/ss1.png)
