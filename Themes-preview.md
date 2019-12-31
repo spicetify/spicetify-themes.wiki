@@ -64,6 +64,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Nord](https://i.imgur.com/weR89yy.jpg)
 
+## OutrunDark
+
+![OutrunDark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OutrunDark/OutrunDark.png)
+
 ## Pop-Dark
 
 ![Pop-Dark](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Pop-Dark/screenshot1.jpg)
