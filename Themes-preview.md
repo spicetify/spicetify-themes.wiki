@@ -1,5 +1,9 @@
 Here you can find a preview of all the themes. Some of them may have different color scheme (in that case you'll find different entries in the same theme, each one named after the color theme).
 
+## Adapta-Nokto
+
+![Adapta-Nokto](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Adapta-Nokto/screenshot.png)
+
 ## Arc-Dark
 
 ![Arc-Dark](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Dark/screenshot.png)
