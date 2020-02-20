@@ -40,6 +40,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Gradianto](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Gradianto/Screenshots/Screenshot_1.png)
 
+## Gruvbox-Gold
+
+![Gruvbox-Gold](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Gruvbox-Gold/screenshot.png)
+
 ## JarvisBot
 
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
