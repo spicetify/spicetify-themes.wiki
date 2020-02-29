@@ -56,6 +56,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Lovelace](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Lovelace/artist-screenshot.png)
 
+## Material-Ocean
+
+![Material-Ocean](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Material-Ocean/screnshot.png)
+
 ## Midnight-Light
 
 ![Midnight-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Midnight-Light/screenshot1.png)
