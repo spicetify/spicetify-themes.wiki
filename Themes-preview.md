@@ -8,6 +8,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Arc-Dark](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Dark/screenshot.png)
 
+## Arc-Green
+
+![Arc-Green](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Green/screenshot.png)
+
 ## Aritim-Dark
 
 ![Aritim-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Aritim-Dark/screenshot.png)
