@@ -36,6 +36,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dark](https://i.imgur.com/Dpfy5Gz.png)
 
+## DeepCoral
+
+![DeepCoral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/DeepCoral/coral.png)
+
 ## Dobbo
 
 ![Dobbo](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dobbo/screenshot.png)
