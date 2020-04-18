@@ -137,3 +137,7 @@ Here you can find a preview of all the themes. Some of them may have different c
 ## WintergatanBlueprint
 
 ![WintergatanBlueprint](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyWintergatanBlueprint.png)
+
+## YoutubeDark
+
+![YoutubeDark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/YoutubeDark/ytdark.png)
