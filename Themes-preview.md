@@ -16,6 +16,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Aritim-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Aritim-Dark/screenshot.png)
 
+## Bittersweet
+
+![Bittersweet](https://i.imgur.com/NLiIYGb.png)
+
 ## Black
 
 ![Black](https://i.imgur.com/HjK3Gab.png)
