@@ -100,6 +100,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Nord](https://i.imgur.com/weR89yy.jpg)
 
+## Onepunch
+
+![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/Onepunch.png)
+
 ## OutrunDark
 
 ![OutrunDark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OutrunDark/OutrunDark.png)
