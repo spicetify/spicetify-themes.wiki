@@ -104,6 +104,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/Onepunch.png)
 
+## Otto
+
+![Otto](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Otto/Otto1.png)
+
 ## OutrunDark
 
 ![OutrunDark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OutrunDark/OutrunDark.png)
