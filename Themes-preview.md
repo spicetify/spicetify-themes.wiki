@@ -68,6 +68,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
 
+## Kaapi
+
+![Kaapi](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Kaapi/play.png)
+
 ## Lovelace
 
 ![Lovelace](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Lovelace/artist-screenshot.png)
