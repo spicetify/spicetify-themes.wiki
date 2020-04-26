@@ -106,7 +106,7 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Onepunch
 
-![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/Onepunch.png)
+![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/OnepunchHome.png)
 
 ## Otto
 
