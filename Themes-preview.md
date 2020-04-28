@@ -28,6 +28,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Challenger-Deep](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Challenger-Deep/ss1.png)
 
+## Coral
+
+![Coral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Coral/screenshot.png)
+
 ## DanDrumStone
 
 ![DanDrumStone](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyDanDrumStone.png)
