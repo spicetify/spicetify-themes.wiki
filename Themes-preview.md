@@ -24,6 +24,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Black](https://i.imgur.com/HjK3Gab.png)
 
+## BurntSienna
+
+![BurntSienna](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BurntSienna/screenshot.png)
+
 ## Challenger-Deep
 
 ![Challenger-Deep](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Challenger-Deep/ss1.png)
