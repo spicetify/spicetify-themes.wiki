@@ -152,6 +152,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Sweet](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Sweet/screenshot.png)
 
+## TrekyGoldenrod
+
+![TrekyGoldenrod](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TrekyGoldenrod/screenshot2.png)
+
 ## TychoAwake
 
 ![TychoAwake](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyTychoAwake.png)
