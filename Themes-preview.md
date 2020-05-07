@@ -130,6 +130,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Nord](https://i.imgur.com/weR89yy.jpg)
 
+## NoSleep
+
+![NoSleep](https://github.com/morpheusthewhite/spicetify-themes/blob/master/NoSleep/NS3.png)
+
 ## Onepunch
 
 ![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/OnepunchHome.png)
