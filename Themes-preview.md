@@ -68,15 +68,15 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ### Base
 
-![Base](https://github.com/khanhas/spicetify-themes/blob/master/Dribbblish/base.png)
+![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/base.png)
 
-### Gow
+### White
 
-![Base](https://github.com/khanhas/spicetify-themes/blob/master/Dribbblish/white.png)
+![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/white.png)
 
 ### Dark
 
-![Dark](https://github.com/khanhas/spicetify-themes/blob/master/Dribbblish/dark.png)
+![Dribbblish-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dark.png)
 
 ## Elementary
 
