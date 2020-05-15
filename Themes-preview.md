@@ -82,6 +82,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Elementary](https://i.imgur.com/w8A5q9U.png)
 
+## Flatten
+
+![Flatten](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Flatten/flatten.png)
+
 ## Gradianto
 
 ![Gradianto](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Gradianto/Screenshots/Screenshot_1.png)
