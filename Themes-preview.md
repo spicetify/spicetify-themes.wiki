@@ -90,6 +90,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Gruvbox-Gold](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Gruvbox-Gold/screenshot.png)
 
+## Honne
+
+![Honne](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Honne/honneimg.png)
+
 ## JarvisBot
 
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
