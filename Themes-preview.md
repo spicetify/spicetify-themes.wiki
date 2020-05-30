@@ -40,7 +40,7 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ### Coral
 
-![Coral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Coral/screenshot.png)
+![Coral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/CherryBlossom/screenshotCoral.png)
 
 ## DanDrumStone
 
