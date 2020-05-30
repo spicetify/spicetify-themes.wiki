@@ -34,9 +34,11 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## CherryBlossom
 
+### CherryBlossom
+
 ![CherryBlossom](https://github.com/morpheusthewhite/spicetify-themes/blob/master/CherryBlossom/screenshot.png)
 
-## Coral
+### Coral
 
 ![Coral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Coral/screenshot.png)
 
