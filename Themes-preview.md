@@ -84,6 +84,18 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dark.png)
 
+### Nord-Dark
+
+![Dribbblish-Nord-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/nord-dark.png)
+
+### Nord-Light
+
+![Dribbblish-Nord-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/nord-light.png)
+
+### Samouraï
+
+![Dribbblish-Samouraï](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/samourai.png)
+
 ## Elementary
 
 ![Elementary](https://i.imgur.com/w8A5q9U.png)
