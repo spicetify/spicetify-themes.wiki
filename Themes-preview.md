@@ -24,6 +24,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Black](https://i.imgur.com/HjK3Gab.png)
 
+## Bloody
+
+![Bloody](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Bloody/screenshot2.jpg)
+
 ## BurntSienna
 
 ![BurntSienna](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BurntSienna/screenshot.png)
