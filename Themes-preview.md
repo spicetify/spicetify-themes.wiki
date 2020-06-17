@@ -84,6 +84,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dark.png)
 
+### Dracula
+
+![Dribbblish-Dracula](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula.png)
+
 ### Nord-Dark
 
 ![Dribbblish-Nord-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/nord-dark.png)
