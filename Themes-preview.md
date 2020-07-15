@@ -76,10 +76,6 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/base.png)
 
-### White
-
-![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/white.png)
-
 ### Dark
 
 ![Dribbblish-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dark.png)
@@ -87,6 +83,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 ### Dracula
 
 ![Dribbblish-Dracula](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula.png)
+
+### Horizon
+
+![Horizon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/horizon.png)
 
 ### Nord-Dark
 
@@ -96,9 +96,17 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Nord-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/nord-light.png)
 
+### Purple
+
+![Purple](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/purple.png)
+
 ### Samouraï
 
 ![Dribbblish-Samouraï](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/samourai.png)
+
+### White
+
+![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/white.png)
 
 ## Elementary
 
