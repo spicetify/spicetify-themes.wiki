@@ -136,7 +136,7 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ### Base
 
-![Kaapi](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Kaapi/play.png)
+![Kaapi](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Kaapi/home.png)
 
 ### Gruvbox
 
