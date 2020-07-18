@@ -22,7 +22,13 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Black
 
-![Black](https://i.imgur.com/HjK3Gab.png)
+### Base
+
+![Base](https://i.imgur.com/HjK3Gab.png)
+
+### Purple
+
+![Purple](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Black/purple.png)
 
 ## Bloody
 
