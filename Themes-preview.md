@@ -90,6 +90,11 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Dracula](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula.png)
 
+
+### Gruvbox
+
+![Dribbblish-Gruvbox](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/gruvbox.png)
+
 ### Horizon
 
 ![Horizon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/horizon.png)
