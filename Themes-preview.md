@@ -201,6 +201,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![OutrunDark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OutrunDark/OutrunDark.png)
 
+## Phosphoria
+
+![Phosphoria](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Phosphoria/screenshot1.png)
+
 ## Pop-Dark
 
 ![Pop-Dark](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Pop-Dark/screenshot1.jpg)
