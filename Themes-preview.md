@@ -189,6 +189,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![NoSleep](https://github.com/morpheusthewhite/spicetify-themes/blob/master/NoSleep/NS3.png)
 
+## OneDarkish
+
+![OneDarkish](https://github.com/lukeiamyo/spicetify-themes/blob/master/OneDarkish/screenshot_artist.png)
+
 ## Onepunch
 
 ![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/OnepunchHome.png)
@@ -246,6 +250,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 ### SeaPunk
 
 ![SeaPunk](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/SeaPunk.PNG)
+
+## VPFut
+
+![VPFut](https://github.com/morpheusthewhite/spicetify-themes/blob/master/VPFut/screenshot.png)
 
 ## WintergatanBlueprint
 
