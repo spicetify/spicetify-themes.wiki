@@ -82,6 +82,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/base.png)
 
+### Beach-Sunset
+
+![Beach-Sunset](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/beach-sunset.png)
+
 ### Dark
 
 ![Dribbblish-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dark.png)
@@ -89,7 +93,6 @@ Here you can find a preview of all the themes. Some of them may have different c
 ### Dracula
 
 ![Dribbblish-Dracula](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula.png)
-
 
 ### Gruvbox
 
