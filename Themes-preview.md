@@ -121,7 +121,13 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Elementary
 
+### Base 
+
 ![Elementary](https://i.imgur.com/w8A5q9U.png)
+
+### BlueContrast
+
+![BlueContrast](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Elementary/screenshot.jpg)
 
 ## Flatten
 
