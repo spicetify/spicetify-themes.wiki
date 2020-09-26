@@ -132,6 +132,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![BlueContrast](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Elementary/screenshot.jpg)
 
+### Nightcity
+
+![Nightcity](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Elementary/nightcity.png)
+
 ## Flatten
 
 ![Flatten](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Flatten/flatten.png)
