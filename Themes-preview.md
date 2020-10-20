@@ -34,6 +34,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Bloody](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Bloody/screenshot2.jpg)
 
+## Blueballs
+
+![Blueballs](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Blueballs/screenshot.png)
+
 ## BurntSienna
 
 ![BurntSienna](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BurntSienna/screenshot.png)
