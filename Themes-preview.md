@@ -126,6 +126,17 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/white.png)
 
+## DribbblishDynamic
+
+### Dark
+
+![DribbblishDynamic-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/DribbblishDynamic/color-match-bg.gif)
+
+### White
+
+![DribbblishDynamic-White](https://github.com/morpheusthewhite/spicetify-themes/blob/master/DribbblishDynamic/white.png)
+
+
 ## Elementary
 
 ### Base 
