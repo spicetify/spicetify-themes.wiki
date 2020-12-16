@@ -187,9 +187,17 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Lovelace](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Lovelace/artist-screenshot.png)
 
+### Lovepink
+
+![Lovepink](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Lovelace/artist-screenshot-Lovepink.png)
+
 ### Mint
 
 ![Mint](https://github.com/Chrissi2812/spicetify-themes/blob/patch-1/Lovelace/artist-screenshot-mint.png)
+
+### Neon
+
+![Neon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Lovelace/artist-screenshot-neon.png)
 
 ## Material-Ocean
 
