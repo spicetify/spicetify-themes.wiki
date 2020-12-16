@@ -193,7 +193,7 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ### Mint
 
-![Mint](https://github.com/Chrissi2812/spicetify-themes/blob/patch-1/Lovelace/artist-screenshot-mint.png)
+![Mint](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Lovelace/artist-screenshot-mint.png)
 
 ### Neon
 
