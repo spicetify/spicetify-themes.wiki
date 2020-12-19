@@ -225,7 +225,7 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Onepunch
 
-![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/OnepunchHome.png)
+![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/1.png)
 
 ## Otto
 
@@ -233,7 +233,7 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Otto](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Otto/Otto1.png)
 
-## Honne
+### Honne
 
 ![Honne](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Otto/honneimg.png)
 
