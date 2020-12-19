@@ -6,15 +6,17 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Arc-Dark
 
+### Base
+
 ![Arc-Dark](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Dark/screenshot.png)
+
+### Aritim-Dark
+
+![Aritim-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Arc-Dark/screenshot-Aritim.png)
 
 ## Arc-Green
 
 ![Arc-Green](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Green/screenshot.png)
-
-## Aritim-Dark
-
-![Aritim-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Aritim-Dark/screenshot.png)
 
 ## Bittersweet
 
@@ -30,10 +32,6 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Purple](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Black/purple.png)
 
-## Bloody
-
-![Bloody](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Bloody/screenshot2.jpg)
-
 ## Blueballs
 
 ![Blueballs](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Blueballs/screenshot.png)
@@ -46,27 +44,19 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Challenger-Deep](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Challenger-Deep/ss1.png)
 
-## CherryBlossom
-
-### CherryBlossom
-
-![CherryBlossom](https://github.com/morpheusthewhite/spicetify-themes/blob/master/CherryBlossom/screenshot.png)
-
-### Coral
-
-![Coral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/CherryBlossom/screenshotCoral.png)
-
-## DanDrumStone
-
-![DanDrumStone](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyDanDrumStone.png)
-
 ## DanDrumStoneNew
 
 ![DanDrumStoneNew](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyDanDrumStoneNew.png)
 
 ## Dark
 
+### Base
+
 ![Dark](https://i.imgur.com/Dpfy5Gz.png)
+
+### Bloody
+
+![Bloody](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dark/screenshot2.jpg)
 
 ## DeepCoral
 
@@ -163,13 +153,23 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Gruvbox-Gold](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Gruvbox-Gold/screenshot.png)
 
-## Honne
-
-![Honne](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Honne/honneimg.png)
-
 ## JarvisBot
 
+### Base
+
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
+
+### CherryBlossom
+
+![CherryBlossom](https://github.com/morpheusthewhite/spicetify-themes/blob/master/JarvisBot/screenshot.png)
+
+### Coral
+
+![Coral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/JarvisBot/screenshotCoral.png)
+
+### DanDrumStone
+
+![DanDrumStone](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyDanDrumStone.png)
 
 ## Kaapi
 
@@ -180,24 +180,6 @@ Here you can find a preview of all the themes. Some of them may have different c
 ### Gruvbox
 
 ![Gruvbox](https://user-images.githubusercontent.com/1497894/81452747-ecf03880-9187-11ea-9303-56bddd477247.png)
-
-## Lovelace
-
-### Base
-
-![Lovelace](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Lovelace/artist-screenshot.png)
-
-### Lovepink
-
-![Lovepink](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Lovelace/artist-screenshot-Lovepink.png)
-
-### Mint
-
-![Mint](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Lovelace/artist-screenshot-mint.png)
-
-### Neon
-
-![Neon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Lovelace/artist-screenshot-neon.png)
 
 ## Material-Ocean
 
@@ -233,7 +215,13 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## OneDarkish
 
+### Base
+
 ![OneDarkish](https://github.com/lukeiamyo/spicetify-themes/blob/master/OneDarkish/screenshot_artist.png)
+
+### VPFut
+
+![VPFut](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OneDarkish/screenshot.png)
 
 ## Onepunch
 
@@ -241,7 +229,13 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Otto
 
+### Base
+
 ![Otto](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Otto/Otto1.png)
+
+## Honne
+
+![Honne](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Otto/honneimg.png)
 
 ## OutrunDark
 
@@ -281,7 +275,25 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## TychoAwake
 
+### Base
+
 ![TychoAwake](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyTychoAwake.png)
+
+### Lovelace
+
+![Lovelace](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/TychoAwake/artist-screenshot.png)
+
+### Lovepink
+
+![Lovepink](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TychoAwake/artist-screenshot-Lovepink.png)
+
+### Mint
+
+![Mint](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TychoAwake/artist-screenshot-mint.png)
+
+### Neon
+
+![Neon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TychoAwake/artist-screenshot-neon.png)
 
 ## Vaporwave
 
@@ -292,10 +304,6 @@ Here you can find a preview of all the themes. Some of them may have different c
 ### SeaPunk
 
 ![SeaPunk](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/SeaPunk.PNG)
-
-## VPFut
-
-![VPFut](https://github.com/morpheusthewhite/spicetify-themes/blob/master/VPFut/screenshot.png)
 
 ## WintergatanBlueprint
 
