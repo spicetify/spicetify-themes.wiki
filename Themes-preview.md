@@ -32,6 +32,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Purple](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Black/purple.png)
 
+## BladeRunner
+
+![BladeRunner](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BladeRunner/bladerunner.png)
+
 ## Blueballs
 
 ![Blueballs](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Blueballs/screenshot.png)
