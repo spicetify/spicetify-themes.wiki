@@ -92,6 +92,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Dracula](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula.png)
 
+### Dracula2
+
+![Dribbblish-Dracula2](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula2.png)
+
 ### Gruvbox
 
 ![Dribbblish-Gruvbox](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/gruvbox.png)
