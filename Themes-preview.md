@@ -231,6 +231,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![VPFut](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OneDarkish/screenshot.png)
 
+### Discord
+
+![Discord](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OneDarkish/discord.png)
+
 ## Onepunch
 
 ![Onepunch](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Onepunch/1.png)
