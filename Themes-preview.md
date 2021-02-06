@@ -66,6 +66,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![DeepCoral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/DeepCoral/coral.png)
 
+## Discord
+
+![Discord](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Discord/Screenshot_1.png)
+
 ## Dobbo
 
 ![Dobbo](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dobbo/screenshot.png)
