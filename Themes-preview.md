@@ -193,6 +193,16 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Gruvbox](https://user-images.githubusercontent.com/1497894/81452747-ecf03880-9187-11ea-9303-56bddd477247.png)
 
+## Matcha
+
+### Base
+
+![Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Matcha/screenshot_dark.png)
+
+### Light
+
+![Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Matcha/screenshot_light.png)
+
 ## Material-Ocean
 
 ![Material-Ocean](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Material-Ocean/screnshot.png)
