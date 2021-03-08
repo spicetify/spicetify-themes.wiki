@@ -267,6 +267,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![OutrunDark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OutrunDark/OutrunDark.png)
 
+## OldSchoolSenn
+
+![OldSchoolSenn](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OldSchoolSenn/playlist.jpg)
+
 ## Phosphoria
 
 ![Phosphoria](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Phosphoria/screenshot1.png)
