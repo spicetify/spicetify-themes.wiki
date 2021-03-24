@@ -331,6 +331,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![NewRetro](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/NewRetro.PNG)
 
+### Samurai
+
+![Samurai](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Samurai/samuraitheme.png)
+
 ### SeaPunk
 
 ![SeaPunk](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/SeaPunk.PNG)
