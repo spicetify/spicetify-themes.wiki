@@ -34,7 +34,13 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## BladeRunner
 
-![BladeRunner](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BladeRunner/bladerunner.png)
+### Base
+
+![Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BladeRunner/BladeRunner.png)
+
+### 2049
+
+![2049](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BladeRunner/2049.png)
 
 ## Blueballs
 
