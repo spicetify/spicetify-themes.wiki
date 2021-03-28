@@ -345,6 +345,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![SeaPunk](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/SeaPunk.PNG)
 
+### Tree-Green
+
+![Tree-Green](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Tree-Green/screenshot.png)
+
 ## WintergatanBlueprint
 
 ![WintergatanBlueprint](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyWintergatanBlueprint.png)
