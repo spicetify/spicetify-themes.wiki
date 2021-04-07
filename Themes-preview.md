@@ -54,6 +54,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Challenger-Deep](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Challenger-Deep/ss1.png)
 
+## Cherry
+
+![Cherry](https://camo.githubusercontent.com/bffec13300f5cd6ad410f4dbeb02dfa2a4e6f831a78f1c8554c1115ab28c54bc/68747470733a2f2f692e696d6775722e636f6d2f68665833784b632e706e67)
+
 ## DanDrumStoneNew
 
 ![DanDrumStoneNew](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyDanDrumStoneNew.png)
