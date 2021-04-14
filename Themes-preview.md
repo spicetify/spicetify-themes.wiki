@@ -134,9 +134,13 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Dribbblish-Samouraï](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/samourai.png)
 
+### Wal
+
+![Dribbblish-Wal](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/wal.gif)
+
 ### White
 
-![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/white.png)
+![Dribbblish-White](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/white.png)
 
 ## DribbblishDynamic
 
