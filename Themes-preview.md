@@ -6,11 +6,11 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Arc-Dark
 
-### Base
+#### Base
 
 ![Arc-Dark](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Dark/screenshot.png)
 
-### Aritim-Dark
+#### Aritim-Dark
 
 ![Aritim-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Arc-Dark/screenshot-Aritim.png)
 
@@ -24,21 +24,21 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Black
 
-### Base
+#### Base
 
 ![Base](https://i.imgur.com/HjK3Gab.png)
 
-### Purple
+#### Purple
 
 ![Purple](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Black/purple.png)
 
 ## BladeRunner
 
-### Base
+#### Base
 
 ![Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BladeRunner/BladeRunner.png)
 
-### 2049
+#### 2049
 
 ![2049](https://github.com/morpheusthewhite/spicetify-themes/blob/master/BladeRunner/2049.png)
 
@@ -64,11 +64,11 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Dark
 
-### Base
+#### Base
 
 ![Dark](https://i.imgur.com/Dpfy5Gz.png)
 
-### Bloody
+#### Bloody
 
 ![Bloody](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dark/screenshot2.jpg)
 
@@ -90,80 +90,80 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Dribbblish
 
-### Base
+#### Base
 
 ![Dribbblish-Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/base.png)
 
-### Beach-Sunset
+#### Beach-Sunset
 
 ![Beach-Sunset](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/beach-sunset.png)
 
-### Dark
+#### Dark
 
 ![Dribbblish-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dark.png)
 
-### Dracula
+#### Dracula
 
 ![Dribbblish-Dracula](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula.png)
 
-### Dracula2
+#### Dracula2
 
 ![Dribbblish-Dracula2](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/dracula2.png)
 
-### Gruvbox
+#### Gruvbox
 
 ![Dribbblish-Gruvbox](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/gruvbox.png)
 
-### Horizon
+#### Horizon
 
 ![Horizon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/horizon.png)
 
-### Nord-Dark
+#### Nord-Dark
 
 ![Dribbblish-Nord-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/nord-dark.png)
 
-### Nord-Light
+#### Nord-Light
 
 ![Dribbblish-Nord-Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/nord-light.png)
 
-### Purple
+#### Purple
 
 ![Purple](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/purple.png)
 
-### Samouraï
+#### Samouraï
 
 ![Dribbblish-Samouraï](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/samourai.png)
 
-### Wal
+#### Wal
 
 ![Dribbblish-Wal](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/wal.gif)
 
-### White
+#### White
 
 ![Dribbblish-White](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Dribbblish/white.png)
 
 ## DribbblishDynamic
 
-### Dark
+#### Dark
 
 ![DribbblishDynamic-Dark](https://github.com/morpheusthewhite/spicetify-themes/blob/master/DribbblishDynamic/color-match-bg.gif)
 
-### White
+#### White
 
 ![DribbblishDynamic-White](https://github.com/morpheusthewhite/spicetify-themes/blob/master/DribbblishDynamic/white.png)
 
 
 ## Elementary
 
-### Base 
+#### Base 
 
 ![Elementary](https://i.imgur.com/w8A5q9U.png)
 
-### BlueContrast
+#### BlueContrast
 
 ![BlueContrast](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Elementary/screenshot.jpg)
 
-### Nightcity
+#### Nightcity
 
 ![Nightcity](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Elementary/nightcity.png)
 
@@ -181,39 +181,39 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## JarvisBot
 
-### Base
+#### Base
 
 ![JarvisBot](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyJarvisBot.png)
 
-### CherryBlossom
+#### CherryBlossom
 
 ![CherryBlossom](https://github.com/morpheusthewhite/spicetify-themes/blob/master/JarvisBot/screenshot.png)
 
-### Coral
+#### Coral
 
 ![Coral](https://github.com/morpheusthewhite/spicetify-themes/blob/master/JarvisBot/screenshotCoral.png)
 
-### DanDrumStone
+#### DanDrumStone
 
 ![DanDrumStone](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyDanDrumStone.png)
 
 ## Kaapi
 
-### Base
+#### Base
 
 ![Kaapi](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Kaapi/home.png)
 
-### Gruvbox
+#### Gruvbox
 
 ![Gruvbox](https://user-images.githubusercontent.com/1497894/81452747-ecf03880-9187-11ea-9303-56bddd477247.png)
 
 ## Matcha
 
-### Base
+#### Base
 
 ![Base](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Matcha/screenshot_dark.png)
 
-### Light
+#### Light
 
 ![Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Matcha/screenshot_light.png)
 
@@ -251,15 +251,15 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## OneDarkish
 
-### Base
+#### Base
 
 ![OneDarkish](https://github.com/lukeiamyo/spicetify-themes/blob/master/OneDarkish/screenshot_artist.png)
 
-### VPFut
+#### VPFut
 
 ![VPFut](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OneDarkish/screenshot.png)
 
-### Discord
+#### Discord
 
 ![Discord](https://github.com/morpheusthewhite/spicetify-themes/blob/master/OneDarkish/discord.png)
 
@@ -269,11 +269,11 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## Otto
 
-### Base
+#### Base
 
 ![Otto](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Otto/Otto1.png)
 
-### Honne
+#### Honne
 
 ![Honne](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Otto/honneimg.png)
 
@@ -319,41 +319,41 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ## TychoAwake
 
-### Base
+#### Base
 
 ![TychoAwake](https://github.com/DoubleJarvis/SpicetifyThemes/raw/master/images/SpicetifyTychoAwake.png)
 
-### Lovelace
+#### Lovelace
 
 ![Lovelace](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/TychoAwake/artist-screenshot.png)
 
-### Lovepink
+#### Lovepink
 
 ![Lovepink](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TychoAwake/artist-screenshot-Lovepink.png)
 
-### Mint
+#### Mint
 
 ![Mint](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TychoAwake/artist-screenshot-mint.png)
 
-### Neon
+#### Neon
 
 ![Neon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TychoAwake/artist-screenshot-neon.png)
 
 ## Vaporwave
 
-### NewRetro
+#### NewRetro
 
 ![NewRetro](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/NewRetro.PNG)
 
-### Samurai
+#### Samurai
 
 ![Samurai](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Samurai/samuraitheme.png)
 
-### SeaPunk
+#### SeaPunk
 
 ![SeaPunk](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Vaporwave/SeaPunk.PNG)
 
-### Tree-Green
+#### Tree-Green
 
 ![Tree-Green](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Tree-Green/screenshot.png)
 
