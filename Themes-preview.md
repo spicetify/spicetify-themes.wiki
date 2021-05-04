@@ -313,6 +313,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Sweet](https://raw.githubusercontent.com/morpheusthewhite/spicetify-themes/master/Sweet/screenshot.png)
 
+## Tidal
+
+![Tidal](https://user-images.githubusercontent.com/37427166/116905153-39881b80-ac04-11eb-8a8c-0f902c726c6c.gif)
+
 ## TrekyGoldenrod
 
 ![TrekyGoldenrod](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TrekyGoldenrod/screenshot2.png)
