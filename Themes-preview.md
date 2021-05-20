@@ -217,6 +217,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Light](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Matcha/screenshot_light.png)
 
+#### Dark-Aliz
+
+![Dark-Aliz](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Matcha/screenshot_dark-aliz.png)
+
 ## Material-Ocean
 
 ![Material-Ocean](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Material-Ocean/screnshot.png)
