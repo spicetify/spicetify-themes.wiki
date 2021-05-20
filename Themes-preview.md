@@ -18,6 +18,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Arc-Green](https://github.com/morpheusthewhite/spicetify-themes/raw/master/Arc-Green/screenshot.png)
 
+## BIB-Green
+
+![BIB-Green](https://camo.githubusercontent.com/6540d20532a785bc5706dcc683a94da82afb8c2f7aaed1ec9ca4b87178bd65c5/68747470733a2f2f692e696d6775722e636f6d2f6c434e755845572e706e67)
+
 ## Bittersweet
 
 ![Bittersweet](https://i.imgur.com/NLiIYGb.png)
