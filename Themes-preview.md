@@ -351,6 +351,10 @@ Here you can find a preview of all the themes. Some of them may have different c
 
 ![Neon](https://github.com/morpheusthewhite/spicetify-themes/blob/master/TychoAwake/artist-screenshot-neon.png)
 
+## Turntable
+
+![Turntable](https://github.com/morpheusthewhite/spicetify-themes/blob/master/Turntable/screenshots/full_app_display.png)
+
 ## Vaporwave
 
 #### NewRetro
